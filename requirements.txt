@@ -1,0 +1,14 @@
+# 训练与推理。请先按硬件环境安装 PyTorch。
+transformers==4.57.3
+peft==0.18.0
+accelerate==1.12.0
+safetensors>=0.4.5
+jinja2>=3.1
+
+# 调用教师模型
+requests>=2.31
+
+# 语料评估
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4

@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Only curated training and evaluation files belong in the repository.
+/data/*
+!/data/README.md
+!/data/samples/
+/data/samples/*
+!/data/samples/colm-1000.jsonl
+!/data/samples/colm-1000.txt
+!/data/sft/
+/data/sft/*
+!/data/sft/train.jsonl
+!/data/sft/val.jsonl
+!/data/sft/user_prompts.txt
+!/data/sft/val_user_prompts.txt
+!/data/sft/dataset_stats.json
+!/data/splits/
+/data/splits/*
+!/data/splits/human_train.txt
+!/data/splits/human_test.txt
+
+# Local reports and model artifacts
+/reports/
+/outputs/
+/checkpoints/
+/models/
+/runs/
+/wandb/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
+
+# Local notes, credentials and release bundles
+/.local/
+/dist/
+/colm-*.zip
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+.DS_Store
+.ipynb_checkpoints/

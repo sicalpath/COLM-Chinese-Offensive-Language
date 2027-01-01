@@ -1,0 +1,16 @@
+{
+  "input_files": [
+    "data/synth/reverse.jsonl",
+    "data/synth/reverse_v2_head.jsonl"
+  ],
+  "counts": {
+    "input_total": 2466,
+    "kept_reverse": 2301,
+    "drop_same_user_cap": 165,
+    "kept_total": 2301,
+    "user_space_to_comma": 817
+  },
+  "train_samples": 2071,
+  "val_samples": 230,
+  "unique_user_prompts": 2211
+}
